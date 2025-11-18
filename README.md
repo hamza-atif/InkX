@@ -174,27 +174,6 @@ InkX/
 | **Storage** | LocalStorage (History) |
 | **Deployment** | Vercel (recommended) |
 
----
-
-## 🚀 Deployment
-
-### Deploy to Vercel (Recommended)
-
-1. **Push your code to GitHub**
-
-2. **Import to Vercel**
-   - Visit [vercel.com](https://vercel.com)
-   - Click "Import Project"
-   - Select your repository
-
-3. **Configure Environment Variables**
-   - Add `GEMINI_API_KEY` in the Vercel dashboard
-   - Go to Settings → Environment Variables
-
-4. **Deploy**
-   - Vercel will automatically build and deploy your app
-   - Your app will be live at `your-app.vercel.app`
-
 ### Manual Build
 
 ```bash
